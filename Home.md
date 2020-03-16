@@ -1,0 +1,2 @@
+![](https://www.techtudo.com.br/noticias/2019/06/conheca-o-fenix-supercomputador-da-petrobras-entre-os-maiores-do-mundo.ghtml)
+![](https://produto.mercadolivre.com.br/MLB-1235322249-notebook-acer-aspire-es15-core-i3-6-geraco-6gb-500gb-156-_JM)
